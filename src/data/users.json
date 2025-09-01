@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Roi",
+    "email": "r@Rr",
+    "address": "dad2",
+    "phone": "231"
+  },
+  {
+    "id": 2,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main Street",
+    "phone": "555-0123"
+  },
+  {
+    "id": 3,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "address": "456 Oak Avenue",
+    "phone": "555-9876"
+  },
+  {
+    "id": 4,
+    "name": "Sinbad",
+    "email": "sinbad.sailor@oceanmail.com",
+    "address": "1234 Seven Seas Avenue, Baghdad, Iraq 10001",
+    "phone": "+964 750 123 4567"
+  }
+]

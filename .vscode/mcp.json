@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "mcp-test": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["build/server.js"],
+      "cwd": "${workspaceFolder}"
+    }
+  },
+  "inputs": []
+}
